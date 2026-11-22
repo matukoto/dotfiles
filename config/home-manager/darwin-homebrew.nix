@@ -23,7 +23,6 @@
       # "felixkratz/formulae"
       "mtgto/macskk"
       "pakerwreah/calendr"
-      "abue-ammar/tinycast"
     ];
 
     brews = [
@@ -43,7 +42,7 @@
       "karabiner-elements"
       "macskk"
       "obsidian"
-      "tinycast"
+      "raycast"
       "vivaldi"
       "wezterm"
       "zoom"
