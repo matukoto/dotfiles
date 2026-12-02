@@ -126,28 +126,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "E419BF07533BDBF48795FC793601C834DD79DB57A8C49CE8E25CFE3A8639958D",
+      "id": "github_release/github.com/astral-sh/uv/0.13.11/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "616883F2325F29AE6788147DA00AD262CADD54EAE17C8C79C61F848697DEEFBD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "68174084FE40B6300361C5B2038066120DC62C92920C22A0F31F6FC74B066B57",
+      "id": "github_release/github.com/astral-sh/uv/0.13.11/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "8DF6512348FEF63198C105F57BF413BB87B90ECEF431663E1AD838906BE38929",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "153E03197588204C04FC4C81CC4BAFBFA4280222A385E4EE36A87AEEC0AE63B4",
+      "id": "github_release/github.com/astral-sh/uv/0.13.11/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "F93134A5A7DD5B7F157E90C7BA1658576F8DABEB30783F24DB33D933DAE92AC7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
+      "id": "github_release/github.com/astral-sh/uv/0.13.11/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "A3D41202A941BE98284F1BD00DD469E9A2450E2207885B1DB85B8680BA843B8B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.10/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "5597970380083A340B7983AF05A84824B4DB1C62B7059C796935B7FD6DC95FD2",
+      "id": "github_release/github.com/astral-sh/uv/0.13.11/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "F6CDB8ACB566D9D6FA1A700EC4AD8DE35F2B6A3A8FE20D8F28774A1972CA694F",
       "algorithm": "sha256"
     },
     {
@@ -346,33 +346,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-darwin-arm64.tar.gz",
-      "checksum": "081E8B48EF046C7A1D1C1F3178FA0260998C2848FA720B600A27F24840E4F8BC",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-darwin-arm64.tar.gz",
+      "checksum": "F7368A2A2142B174A5D9CC8B400AFF124032A03399FCD19AE0379EC9E8C3CA9E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-darwin-x64.tar.gz",
-      "checksum": "FC3827DFC74229C6045E12CCA2F517DB0B1AB11D05C3A9C7D5195A3C39FA67C8",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-darwin-x64.tar.gz",
+      "checksum": "D8617301841898519AB6C7501CF46956A6E6A003178A82D1D2918A93A150447A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-linux-arm64.tar.gz",
-      "checksum": "24591C89A6A155F26E97BD081EA20F55C12E8A423EAAD01386E7C49A80990846",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-linux-arm64.tar.gz",
+      "checksum": "1B61F524955F48A1DD1F7DD5D4A50483D24F21904E3A95E60DF3A0BE318EEB6C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-linux-x64.tar.gz",
-      "checksum": "D12052D8CB42C0EE4345FB625D3D65DFC6E19F65277E2A4827EE10723ADCE8AA",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-linux-x64.tar.gz",
+      "checksum": "71D6821A726F2ED911A5FAECF5F8B26E9A288A6D31A8D6DFEAE404177C3A33D7",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-win32-arm64.zip",
-      "checksum": "33087F22D548321A5E0682FDF4DAA6A872AD9DCEDB00D7F22C004D9033E21039",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-win32-arm64.zip",
+      "checksum": "E6BEC6CF32336DEA2620841544F02ACE1230DEAEF44D8AB09AB29ED8AA753519",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.117/copilot-win32-x64.zip",
-      "checksum": "57A7101FB6D7E3FC43B34F35C58A527C2A42762FB493A75630A17A47C3F115E7",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.118/copilot-win32-x64.zip",
+      "checksum": "E4E93EA46F8D2062B5A6BC892AD8B768A4F84F203395E0E4BA314B1A37645E0B",
       "algorithm": "sha256"
     },
     {
@@ -581,28 +581,28 @@
       "algorithm": "sha512"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_darwin_amd64",
-      "checksum": "D33EEE0DA0F92835B3562E9767A05CEE7E4EAEEF47DAA03BFD09DA17B4B590A6",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_darwin_amd64",
+      "checksum": "443074CBEDA9421D3733E33F2600F918F92A0E3386DFD012379A7C933F06E89D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_darwin_arm64",
-      "checksum": "B7C872DB63553CCFFC7253ABA3ED7D4885A27D83F1BA567B1138C6315A5847E5",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_darwin_arm64",
+      "checksum": "F47C095E05B61181986AE2043FF5025B6B7232AC194A75F519AB3F8E364653A9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_linux_amd64",
-      "checksum": "76E77641FAA025814B77F153B29796B8E6FA2FCA03E0C76A691608B86C7EA7BF",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_linux_amd64",
+      "checksum": "F2492D84C0608CCCADABF7B1F94F0B669352F17C5D19ECAC5F1418B6835F5E41",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_linux_arm64",
-      "checksum": "5F2DB09DAE91FCA848F7ADBDD014632E921A383863A2AD7E0450AD3ABA0C6489",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_linux_arm64",
+      "checksum": "80D76B688845A088C186A33842AB92678DE473535E8C4A52A8777D0C69BD435A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/mvdan/sh/v3.14.1/shfmt_v3.14.1_windows_amd64.exe",
-      "checksum": "13629CE28442CA80B6B5A819F7574AB39E1C28C6E26734CA816C9714E04851DF",
+      "id": "github_release/github.com/mvdan/sh/v3.15.0/shfmt_v3.15.0_windows_amd64.exe",
+      "checksum": "78A8D36B2E43FB791F47E34A8185F0252DA0111DBA89F86BC66482D0815859A5",
       "algorithm": "sha256"
     },
     {
@@ -986,18 +986,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.0.pkg",
-      "checksum": "458855D5A11DD0FD0D431B5A290DBBAC9433D09B71F75BE704035978B4AE0C0B",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.1.pkg",
+      "checksum": "9572D606A47FE3EEAC2DE0FEEE774451058DC83EAC42531908186B1ED8B29AB0",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.0.zip",
-      "checksum": "A1528F2305D1E5BA35705F3D20759A249FFDF1FDFF5054CD636F28FAB439D465",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.1.zip",
+      "checksum": "A21ACDA296FF391795C2CD70F500FBF1668D0BA9893F52F5B5FFAC33EFF4FA9A",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.0.zip",
-      "checksum": "91B692B02A6AF590E5690A969703F5EAC42CACD68B982B939570B9D91841247B",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.1.zip",
+      "checksum": "7BA41EB459DE9FCB6A631E4B3174D343F36DB868E83932B1E14F1DF87D9E34D7",
       "algorithm": "sha256"
     },
     {
