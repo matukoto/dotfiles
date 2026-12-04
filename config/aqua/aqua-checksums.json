@@ -151,23 +151,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.25.1/atuin-aarch64-apple-darwin.tar.gz",
-      "checksum": "C2D94AE74DA55C644DE08CE3EEDB0ABD5F4A32340F3E9B8E2DADE29764AC524C",
+      "id": "github_release/github.com/atuinsh/atuin/v18.26.0/atuin-aarch64-apple-darwin.tar.gz",
+      "checksum": "D339516ED61EA550B0BFD3C5376F54D1B33A76AADAA3AFB8485720B9ABDD1C97",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.25.1/atuin-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "A76AFF915BE408F15ECA033DFBD555BB8D1237E83B09562F7481636F7894555F",
+      "id": "github_release/github.com/atuinsh/atuin/v18.26.0/atuin-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "00869644839922675C5AB9533A4A982BC0256D62D627F84B55EAD35EBBA4B911",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.25.1/atuin-x86_64-pc-windows-msvc.zip",
-      "checksum": "8C1A4C51251FD79F93551DCB66D23E8E34B3D49DF56E47DBF853418CFADC167A",
+      "id": "github_release/github.com/atuinsh/atuin/v18.26.0/atuin-x86_64-pc-windows-msvc.zip",
+      "checksum": "1F2F5F2FDEFA558841B11F34414679FAFEFB4537DEBE7087530E36B3B1F2FFEB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.25.1/atuin-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "F2BC97588D5AA91F49B992298544E13776DF044CB4BAF606875C7CC8444E9E00",
+      "id": "github_release/github.com/atuinsh/atuin/v18.26.0/atuin-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "3A5DFC6C8D627C3E21721C68F4705C6C50C579B6DF5CA7C833D22B72A0E41C1F",
       "algorithm": "sha256"
     },
     {
@@ -506,28 +506,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz",
-      "checksum": "56AFFDD8DE5527894DCA6DC3D7E0A99A873B0F004D7AABC30AE407D3F48B0A79",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz",
+      "checksum": "4EA9CE683EB2A3350FB87940161B0C2C15E5D98DFF3F410860401C9C9664C11A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.xz",
-      "checksum": "3C89DB4EDCAB7CF1C27BFF178882E0F6F27F7AFDF54E859FA041FCA10FEBE4C6",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.darwin.x86_64.tar.xz",
+      "checksum": "31B90F7479FF233E612E5A30B8120BD16194BC7453E9DFDBEC40328AD791850A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz",
-      "checksum": "12B331C1D2DB6B9EB13CFCA64306B1B157A86EB69DB83023E261EAA7E7C14588",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz",
+      "checksum": "CE1D8583A588C1065AFC6808EE2D80746D463228323281E625300B3C5DF35491",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz",
-      "checksum": "8C3BE12B05D5C177A04C29E3C78CE89AC86F1595681CAB149B65B97C4E227198",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz",
+      "checksum": "28827970D4166F58329182A0593F506EA54B40E34F18414FF43392BAFF9DC754",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.zip",
-      "checksum": "8A4E35AB0B331C85D73567B12F2A444DF187F483E5079CEFFA6BDA1FAA2E740E",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.zip",
+      "checksum": "42C9B96F4FE8A066C2895AF28EB6DDFC95CC90EC17D0B7DDB8CED40237418507",
       "algorithm": "sha256"
     },
     {
