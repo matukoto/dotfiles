@@ -22,7 +22,7 @@ packages:
   - name: junegunn/fzf@v0.75.0
   - name: sharkdp/fd@v10.5.2
   - name: jqlang/jq@jq-1.8.2
-  - name: atuinsh/atuin@v18.25.1
+  - name: atuinsh/atuin@v18.26.0
   - name: sxyazi/yazi@v26.9.1
   - name: denoland/deno@v2.9.8
   - name: kubernetes/kubectl@v1.37.3
@@ -48,7 +48,7 @@ packages:
     # LSP Formatter Linter
   - name: github/copilot-language-server-release@1.576.0
   - name: LuaLS/lua-language-server@3.19.2
-  - name: koalaman/shellcheck@v0.11.0
+  - name: koalaman/shellcheck@v0.12.0
   - name: mvdan/sh@v3.15.0
   - name: JohnnyMorganz/StyLua@v2.6.0
   - name: tamasfe/taplo@0.10.0
