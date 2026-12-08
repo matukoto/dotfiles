@@ -796,33 +796,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-apple-darwin.tar.gz",
-      "checksum": "5362DA8CB2928F98F3CE0FFDA697CF0F8DE70081DB000DAE316D6D3A404F6CF0",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-apple-darwin.tar.gz",
+      "checksum": "216B41285A4E07BA8029ECC3E084F7C695186C274F4AE157D8787DE25D93498E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-pc-windows-msvc.zip",
-      "checksum": "1822B6CF1AF28071B056976D3F445359D61DF324918FFE76C6D0F851EEF9366F",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-pc-windows-msvc.zip",
+      "checksum": "79D95A4BC7158974E014000C5EAF9E8EC8B0D8747F412E75490C563D8BC5EB27",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "341F5CBF24699FA0B27EC88965AD25F862EA09E15D35A543FD6FFDFF1D2AA00D",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D29296FAADD11DB877086492DCA0A3E8BB042DDAF9C3501323102A35EA20A499",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-apple-darwin.tar.gz",
-      "checksum": "344E4D38787E0AA86DD522AE5462E6FB6DA1227691F81A79FFED480A4563CCB3",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-apple-darwin.tar.gz",
+      "checksum": "BD4ECA9C15938F848002E8C87B33D5A6EB15D4126E20049482BBD1186623A55C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
-      "checksum": "7764F861805376AF2812DD78C84FADC16B714CF3F346BAED9B597BFDA8484403",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
+      "checksum": "072C2829E53D009B32BFA11A176900C2E7EE8348245BCC5B48E4F283519BE227",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "10C8EB4CB3B761D9BF59EA828444C2DAB36C900B7D69A69E08814B286969DF89",
+      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "FBB1A6B10F148B0CC7A174601430D0F29B80DF2A115F2AB2CFC3B1C744DF0E04",
       "algorithm": "sha256"
     },
     {
