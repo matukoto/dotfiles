@@ -376,28 +376,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-arm64-1.577.0.zip",
-      "checksum": "86719065F0F3656C59E18FF882A6345F582554D3799D9FFFE363F21B40D90C80",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.578.0/copilot-language-server-darwin-arm64-1.578.0.zip",
+      "checksum": "845C8A55DE6ECB52A94991DD6469F595393A440D9EB64E7E0A43E0C874322154",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-darwin-x64-1.577.0.zip",
-      "checksum": "1BF505119625D1C1FE477548FA44CF77EDCCE699CD5BDAADCC78E23A5F82D9DB",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.578.0/copilot-language-server-darwin-x64-1.578.0.zip",
+      "checksum": "86ED8F38213D007B68F313A6AF55F154BB9D9B0EEAC647CEFD577B6E0EB136BF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-arm64-1.577.0.zip",
-      "checksum": "109D607A2F92954824CC9F6F33EF51A2944595F29AE5576688E515C3B8214B88",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.578.0/copilot-language-server-linux-arm64-1.578.0.zip",
+      "checksum": "32A3440818AD8BB5385A2DE3D52E8726636F126A15CBB139245573E79E5061E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-linux-x64-1.577.0.zip",
-      "checksum": "E9B35EE13ABD1347231CC6EAAB92424A450754230D18DFB7BDF631C08AAAF289",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.578.0/copilot-language-server-linux-x64-1.578.0.zip",
+      "checksum": "17DA79A64393066467C0C5743DBB555304EC761CCA5B24EB3863736DA4BF3862",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.577.0/copilot-language-server-win32-x64-1.577.0.zip",
-      "checksum": "AD9C5922E47542D590F762E937F6BB294AC81ED8DF0D9D618A0C26950F2EBBB8",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.578.0/copilot-language-server-win32-x64-1.578.0.zip",
+      "checksum": "0D34AB44BCD36B8FFAF970FCF6733CC79FC13FA000D145C9F8491081916E4288",
       "algorithm": "sha256"
     },
     {
@@ -1056,33 +1056,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-darwin-arm64.zip",
-      "checksum": "97077EE772F5EC5F6A5AB9C8365B1022C3FE83368F4AEC83D38EB544DFB3400E",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-darwin-arm64.zip",
+      "checksum": "95A6C89AA5E6A73BA96CE74AC991C2A9069E15DEE55B06ABC3EF0B8C8BCC952E",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-darwin-x64.zip",
-      "checksum": "22DD67FC7D02ACAE1E9D0A3241FC39212AAD43357BFEE97BD2344F8DA2BF1C86",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-darwin-x64.zip",
+      "checksum": "ECF2329AC511FA2F70931035A0E978C599D0C5691BCC6151275AF1899C727129",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-linux-arm64.tar.gz",
-      "checksum": "D9728B00903624972871C9C19D5C66A1851F8499D532C93666ACF5A465454A5E",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-linux-arm64.tar.gz",
+      "checksum": "80CC40D5E38BDD55B70582CB640B94A2F66D336868D3683D1265304119DF65B1",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-linux-x64.tar.gz",
-      "checksum": "51A439E5522D4DD05C2AC8E97CF3CFDDEFFDC3D4116F644ACB901741D940FDFF",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-linux-x64.tar.gz",
+      "checksum": "FEA03236FE825C9FCDEBE879DC227D88031580656769FB38742CCDD7CCE90FA9",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-windows-arm64.zip",
-      "checksum": "17C6F93AF9DD402948C441166B5232798A647DE3790594BB918CE1EE889DE04F",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-windows-arm64.zip",
+      "checksum": "86ECB13D6FAADBEC300CBA92EB5C72CA1DCECCADBDA58112252DFADB2A35FCCA",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.4.5/opencode-windows-x64.zip",
-      "checksum": "81C16317FE4EDC8CDC550219B059CF57BAA585BBF63C0233700ADD9EEFE04C20",
+      "id": "http/opencode.ai/files/bin/2.4.6/opencode-windows-x64.zip",
+      "checksum": "A7419F73DC9C4EC0F12AB13573D13D425346A9EA04DCB6ABADDA99D9EAF2BFAD",
       "algorithm": "sha256"
     },
     {
