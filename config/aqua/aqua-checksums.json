@@ -631,28 +631,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.175.0/codex-package-aarch64-apple-darwin.tar.gz",
-      "checksum": "B945D88AA513C6EAA7BB8CACF8E81622E87653E72B205BABACD8962362000915",
+      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-aarch64-apple-darwin.tar.gz",
+      "checksum": "2118EBDA64EDD3B57C28E49C8179BEBCE62706F79881DD66CFD83FC5B2455655",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.175.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "6EAE104BF6FE9DB0AB2549BD24153433E3CD85072A8F9A608DE4071D49992C98",
+      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "82936EA0FBA969859D5E8F44573317F893891AA11D6EE7334116400D4F9B3807",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.175.0/codex-package-x86_64-apple-darwin.tar.gz",
-      "checksum": "A90885A085AC952293F87CE98E521948BF9CDB2482E003A76BC64A862E67932C",
+      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-apple-darwin.tar.gz",
+      "checksum": "307A132E16B7E097B307C2EBBFD8F250C87EFDA1BD90E0A3CAC0173483573EB0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.175.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
-      "checksum": "D573B2F9CCF380D05A1628B2E17C991230E7EFA7064C6899C98653C019A51886",
+      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+      "checksum": "9F2119E76C387831F80E6D708D9891B8EC9595F2740196328DB3FF54CC911F42",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.175.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "B9EE41B79C26C8317001828FC6DD4EA30B38C8B191EC53AE8D56BF3148672281",
+      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "E8F305734E438D802D01ACF23E05583025C0469B83816FB7012A26FB2BF83C1E",
       "algorithm": "sha256"
     },
     {
@@ -986,18 +986,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.6.pkg",
-      "checksum": "C26B8C6E26E2CF1347FB7D57C1C696A3D72E1B1224AF99F939D69149C55F67BF",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.7.pkg",
+      "checksum": "1B127928D0AB5383FBEBA6AF3CE03ADB67B43D8A8D068C4873EFBE9C627A8958",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.6.zip",
-      "checksum": "C42638D9089DCCC1FF2CEC9C3AA7CD8559A557B37B0C5F7E9C997B46788B29E3",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.7.zip",
+      "checksum": "823285D1DFB9ED0F1DF8A5AC28591A58D574FBF4680DF53D74452E9A44937557",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.6.zip",
-      "checksum": "C435CFDE7E21708FB004DA4E8CF18B6BB0A2B1DA8069F542DF5A62627759D794",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.7.zip",
+      "checksum": "392C068DBE744158B8D78B799D45CE2CAB314718A59C52CA87F1A023351260C7",
       "algorithm": "sha256"
     },
     {
