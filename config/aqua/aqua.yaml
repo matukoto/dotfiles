@@ -44,7 +44,7 @@ packages:
   - name: anomalyco/opencode@v2.5.1
   - name: github/copilot-cli@v1.0.124
   - name: sharkdp/hyperfine@v2.0.0
-  - name: openai/codex@rust-v0.177.0
+  - name: openai/codex@rust-v0.177.1
     # LSP Formatter Linter
   - name: github/copilot-language-server-release@1.580.0
   - name: LuaLS/lua-language-server@3.19.2
