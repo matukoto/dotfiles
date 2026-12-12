@@ -376,28 +376,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.579.0/copilot-language-server-darwin-arm64-1.579.0.zip",
-      "checksum": "F7D9935FF3E6F22AE8D0856860EB205750EFE150DF6606459E395804C64F82FE",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.0/copilot-language-server-darwin-arm64-1.580.0.zip",
+      "checksum": "BF8E7FFB6723B8FE3AC11FF125912FE7444A8D7AC341E1B7792D1C3B1BAA0729",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.579.0/copilot-language-server-darwin-x64-1.579.0.zip",
-      "checksum": "8D9CB453D92D369753D55704CFF098C8AEA945947117EDF1F860F55507931585",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.0/copilot-language-server-darwin-x64-1.580.0.zip",
+      "checksum": "DE1418E210472EFB1FE4A4E4D2934B5E3DE7012C379A201B9C86B46B36D48368",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.579.0/copilot-language-server-linux-arm64-1.579.0.zip",
-      "checksum": "F5643476F39CDB355CC4AB1D9A057FDE058DDBD7F478358C1CCC0CAA2C52DDF1",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.0/copilot-language-server-linux-arm64-1.580.0.zip",
+      "checksum": "D8A33FC4EA0D47EBB6AE934F172C7EF850EF829CFF37C84F213A9038D42947E3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.579.0/copilot-language-server-linux-x64-1.579.0.zip",
-      "checksum": "CB5D6588252DAF545C1FC9D3B203A6335D488E4C5EE19498EF5C2083EF92D8D4",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.0/copilot-language-server-linux-x64-1.580.0.zip",
+      "checksum": "2C94911B7D9F0991FDFE6F375C93A679CB4833CEE0BB1005B55261037628C389",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.579.0/copilot-language-server-win32-x64-1.579.0.zip",
-      "checksum": "A93FA5E9824D1B5AB954F82702BE5F5B6D171C37E51EEEA3904BD0DA421DA17E",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.0/copilot-language-server-win32-x64-1.580.0.zip",
+      "checksum": "7733F8AE874D43E8343B759E7F4451E8BAB4F96D39C47576FF1DA5945ECD4FCD",
       "algorithm": "sha256"
     },
     {
@@ -631,28 +631,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-aarch64-apple-darwin.tar.gz",
-      "checksum": "2118EBDA64EDD3B57C28E49C8179BEBCE62706F79881DD66CFD83FC5B2455655",
+      "id": "github_release/github.com/openai/codex/rust-v0.177.0/codex-package-aarch64-apple-darwin.tar.gz",
+      "checksum": "6B3B461BB5F22ED40491B25FF20C5B46C7B9D51D78E53F018EFCF235CDC193A1",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "82936EA0FBA969859D5E8F44573317F893891AA11D6EE7334116400D4F9B3807",
+      "id": "github_release/github.com/openai/codex/rust-v0.177.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "470157800043D61EDB7F411A006143AC0950C8BC3CAE2204E727DF8E5B65DEED",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-apple-darwin.tar.gz",
-      "checksum": "307A132E16B7E097B307C2EBBFD8F250C87EFDA1BD90E0A3CAC0173483573EB0",
+      "id": "github_release/github.com/openai/codex/rust-v0.177.0/codex-package-x86_64-apple-darwin.tar.gz",
+      "checksum": "9004701F47007574F09EAFC9CB1FC042C060A8D5DD4AF2F951AC1DD5E0088CB2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
-      "checksum": "9F2119E76C387831F80E6D708D9891B8EC9595F2740196328DB3FF54CC911F42",
+      "id": "github_release/github.com/openai/codex/rust-v0.177.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+      "checksum": "3DF6357FD386AC8426AE8ADA2E4749B0FEA33F0EF23B0EA56DCD8AF949F82F08",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/openai/codex/rust-v0.176.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "E8F305734E438D802D01ACF23E05583025C0469B83816FB7012A26FB2BF83C1E",
+      "id": "github_release/github.com/openai/codex/rust-v0.177.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "7BF8E24FCE34AC461B4B4FEB99030831ED083EE39C3A326FAADF57B75EEFAE14",
       "algorithm": "sha256"
     },
     {
