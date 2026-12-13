@@ -22,7 +22,7 @@ packages:
   - name: junegunn/fzf@v0.75.0
   - name: sharkdp/fd@v10.5.2
   - name: jqlang/jq@jq-1.8.2
-  - name: atuinsh/atuin@v18.27.0
+  - name: atuinsh/atuin@v18.28.0
   - name: sxyazi/yazi@v26.9.1
   - name: denoland/deno@v2.9.9
   - name: kubernetes/kubectl@v1.37.4
@@ -42,9 +42,9 @@ packages:
   - name: oven-sh/bun@bun-v1.4.5
   - name: tree-sitter/tree-sitter@v0.27.2
   - name: anomalyco/opencode@v2.5.1
-  - name: github/copilot-cli@v1.0.124
+  - name: github/copilot-cli@v1.0.125
   - name: sharkdp/hyperfine@v2.0.0
-  - name: openai/codex@rust-v0.177.1
+  - name: openai/codex@rust-v0.177.3
     # LSP Formatter Linter
   - name: github/copilot-language-server-release@1.580.1
   - name: LuaLS/lua-language-server@3.19.2
