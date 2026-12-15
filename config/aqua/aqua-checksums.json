@@ -26,53 +26,53 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-linux-aarch64.zip",
-      "checksum": "8E67539E5FDF7A81CD03CF592B0DF18D3BB96EE17A5EA5D9BF67B86387B903B0",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-linux-aarch64.zip",
+      "checksum": "C5E4B625C4B2C64BA12B43E3AD762C379C8D61610E144500C29A35547EB83C32",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-linux-x86_64-musl.zip",
-      "checksum": "48EE7DB28346F96F4BD545E190AB080A88A7B5A664E97649CF5D5C60426F402D",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-linux-x86_64-musl.zip",
+      "checksum": "AABE53D02E8F13A8A105A4D440F0352CB6EB4F22989F337C79BC5EF659277856",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-macos-aarch64.zip",
-      "checksum": "DAB9B66D340CA5FFC8225211F1DCF89B84783E09B8CBEC8C518497EBA81F3C42",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-macos-aarch64.zip",
+      "checksum": "34490CC709EECB943296CD4604580A723D875D456A61CF7403875BFD49E486DC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-macos-x86_64.zip",
-      "checksum": "90779AA873837B2DFF8EB3361BD27950303914C24265A59CAE0A0D0629D71585",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-macos-x86_64.zip",
+      "checksum": "C09647CF6C73B12F943B9423503663E5DC993BA9962FB844E515616AAA595E6D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.6.0/stylua-windows-x86_64.zip",
-      "checksum": "FD13B4014E3B779C244BBC03F2C282E357F15BC526DE6A6FA5ECBC447538313C",
+      "id": "github_release/github.com/JohnnyMorganz/StyLua/v2.7.0/stylua-windows-x86_64.zip",
+      "checksum": "137708771AFFEB81CAFAE6F16FDC34C8C180A9948F7FB1782379BC46EDC43C50",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-arm64.tar.gz",
-      "checksum": "79149584320A23BD5FCD5BC31F47A1975ACD8A4560A0E89036BB1016FA61687F",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-arm64.tar.gz",
+      "checksum": "989887857042EE424E0685F2C75CF0081E4E939A56FFCBAC4B4A393988066993",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-darwin-x64.tar.gz",
-      "checksum": "6F2174ECE5EC63BCD9D5B22B2C902445C1CD9045FAFE48C62602448EBF4C09CC",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-darwin-x64.tar.gz",
+      "checksum": "3072A274B6B912A3B5C683D908F54D25BE24B09DF89A2F4EEF39376766087BD4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-arm64.tar.gz",
-      "checksum": "17B8E401A874440ADEB649E5024C364F2BB9D15156C74A40E56D1AE9A1B2E4F2",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-arm64.tar.gz",
+      "checksum": "DAF2D6378FB77F33276918503E2BEF365C68F5B53961E0A6A66AE22657340E6D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-linux-x64.tar.gz",
-      "checksum": "93AD326B10F6C00911DD8C450FA098332DBD8F9F45D1052F5636A2D54479B947",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-linux-x64.tar.gz",
+      "checksum": "A43117EA088FF99C5B312E57C2D491D5FE4D31C9014550778D95AEE1E356A558",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.2/lua-language-server-3.19.2-win32-x64.zip",
-      "checksum": "4A3DC851B3B31E7B75A23F645D1BA4A2137579A55F5FA4EDBB17A3E2A6254044",
+      "id": "github_release/github.com/LuaLS/lua-language-server/3.19.4/lua-language-server-3.19.4-win32-x64.zip",
+      "checksum": "2E4C5E5BF7C0EFC88AF194C16E5DEFE2BDA684ED9C26BDCDFEB8408CA889E95C",
       "algorithm": "sha256"
     },
     {
@@ -376,28 +376,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.1/copilot-language-server-darwin-arm64-1.580.1.zip",
-      "checksum": "CA41B04459B78BFAC7834BF3B44253B070EEFAA6CE71BA5A3EF52FC3D63E239D",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-darwin-arm64-1.580.2.zip",
+      "checksum": "C73DDBA4385B4158831557BABF9118C97C1959C9C4439ACDDCE1E6D6AB83B80A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.1/copilot-language-server-darwin-x64-1.580.1.zip",
-      "checksum": "522774E685035C2C719CCB8C9FEA8D4BDA84DACBBF5F725155D15EDEA30E4F93",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-darwin-x64-1.580.2.zip",
+      "checksum": "8B3A11C4059D99D3264CBE2B1155446F4E43D6F68A6F90C5F26E18CA0F8DA7D6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.1/copilot-language-server-linux-arm64-1.580.1.zip",
-      "checksum": "100D33DE378ED3872B90B896C6F5C809C8E26F59AEBF43579F883E3DB55B6A6F",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-linux-arm64-1.580.2.zip",
+      "checksum": "3D4679D2F4FC75CDF6403C07ED4915609DC3B471532A5D351B38EBA5194A36E8",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.1/copilot-language-server-linux-x64-1.580.1.zip",
-      "checksum": "8855A1E1492370DAC4EE014C0A1B5B9CCBDB4C79D722E930A972211F72E9B878",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-linux-x64-1.580.2.zip",
+      "checksum": "A2F2633E8D7BD83C585FA39DC0CE8CD47053F74774B6748807F0542C9DC1D043",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.1/copilot-language-server-win32-x64-1.580.1.zip",
-      "checksum": "A815560BAF5C56C282218018C0134A68937640613A2BF52730EA6D6D1F763A8A",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-win32-x64-1.580.2.zip",
+      "checksum": "805FE370F58702CC22E45F9461AB1DBD780E371F48A8D941D27906A9CFF5FD3F",
       "algorithm": "sha256"
     },
     {
@@ -906,33 +906,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-arm64.gz",
-      "checksum": "34FCC5C4FA7BDD2058A2A45A03B6EB9A49B03A93B6D52EC750F99B1516D98D33",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-arm64.gz",
+      "checksum": "E6F441FAC912F570D5ACB20102207D72ED7DD45CE4F14DB6396E1A72EFBBB1E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-linux-x64.gz",
-      "checksum": "7ED56D152C52437397B9FCAA43CF341F49933CECC1CA291843F0D347C6E2CB3A",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-linux-x64.gz",
+      "checksum": "7E2749220BEB2AA6CFDDE777B71539BD6DFBBCAF6AD5ECF5C2FE19EEEABB2C6E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-arm64.gz",
-      "checksum": "5A08B66E5713B0C69691611250B2191D07139647A3C6E39BA85954284B634D2D",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-arm64.gz",
+      "checksum": "81BF1414C73C7256CF30BF4C82A9F962B1AEE49FA610FF540C5459D02FFFBA28",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-macos-x64.gz",
-      "checksum": "FEFE3A26E93D4EF7A16711C18587801D7D96C3DEC3305DB112FE4143CD900D91",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-macos-x64.gz",
+      "checksum": "453BA0FEE336703215130066B346B12912B15146BEDB9FE16D72DBC02B2BDC10",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-windows-arm64.gz",
-      "checksum": "45BE92C6537758F7C9A880F4598D45B435B6FA0B5A4AB5D48284B1E9B2225A11",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-windows-arm64.gz",
+      "checksum": "97C3DA7A3039136E4E92C22DC1C3BF1A1DC6739E5B0CFE45B28ED623241DF589",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.2/tree-sitter-windows-x64.gz",
-      "checksum": "230779EE4A729E3044D4A8ED57490B776EA1BAC0671D12AFBD6F5B4D1878F1D0",
+      "id": "github_release/github.com/tree-sitter/tree-sitter/v0.27.3/tree-sitter-windows-x64.gz",
+      "checksum": "A4F2BFB505EB1EB0BBF77FCC18201208F29EDA3302C33D0177E19E990E2EFBF6",
       "algorithm": "sha256"
     },
     {
