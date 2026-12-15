@@ -19,7 +19,7 @@ packages:
   - name: sharkdp/bat@v0.27.0
   - name: eza-community/eza@v0.23.5
   - name: starship/starship@v1.28.0
-  - name: junegunn/fzf@v0.75.0
+  - name: junegunn/fzf@v0.76.0
   - name: sharkdp/fd@v10.5.2
   - name: jqlang/jq@jq-1.8.2
   - name: atuinsh/atuin@v18.28.0
@@ -42,7 +42,7 @@ packages:
   - name: oven-sh/bun@bun-v1.4.5
   - name: tree-sitter/tree-sitter@v0.27.3
   - name: anomalyco/opencode@v2.5.1
-  - name: github/copilot-cli@v1.0.125
+  - name: github/copilot-cli@v1.0.126
   - name: sharkdp/hyperfine@v2.0.0
   - name: openai/codex@rust-v0.177.4
     # LSP Formatter Linter
