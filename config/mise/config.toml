@@ -22,7 +22,7 @@
     "npm:yaml-language-server" = "2.0.0"
     "npm:fixjson" = "1.1.2"
     "npm:markdownlint-cli2" = "0.24.2"
-    "npm:sql-formatter" = "15.10.0"
+    "npm:sql-formatter" = "15.10.1"
     "go:github.com/sqls-server/sqls" = "0.2.48"
 [settings]
     experimental = false
