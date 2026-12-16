@@ -376,28 +376,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-darwin-arm64-1.580.2.zip",
-      "checksum": "C73DDBA4385B4158831557BABF9118C97C1959C9C4439ACDDCE1E6D6AB83B80A",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.3/copilot-language-server-darwin-arm64-1.580.3.zip",
+      "checksum": "8D97FB8AB6FEFA7B571A6906D61268C4A818EE4BA231DB118D5BCFE8B8EA3980",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-darwin-x64-1.580.2.zip",
-      "checksum": "8B3A11C4059D99D3264CBE2B1155446F4E43D6F68A6F90C5F26E18CA0F8DA7D6",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.3/copilot-language-server-darwin-x64-1.580.3.zip",
+      "checksum": "7BBB7A3A0C66D42902401C950F53CA89B417A42FFB0D726162E74C84B950F942",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-linux-arm64-1.580.2.zip",
-      "checksum": "3D4679D2F4FC75CDF6403C07ED4915609DC3B471532A5D351B38EBA5194A36E8",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.3/copilot-language-server-linux-arm64-1.580.3.zip",
+      "checksum": "42B1CE6FF6DDA6599AF528E8FC9D6C5BDF6C26A0AA9CD84DEF8E7821512E6483",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-linux-x64-1.580.2.zip",
-      "checksum": "A2F2633E8D7BD83C585FA39DC0CE8CD47053F74774B6748807F0542C9DC1D043",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.3/copilot-language-server-linux-x64-1.580.3.zip",
+      "checksum": "DDA17950B58F0A0FCB6061699ED4415877B6C44699970EEBD4369F7D906F7655",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.2/copilot-language-server-win32-x64-1.580.2.zip",
-      "checksum": "805FE370F58702CC22E45F9461AB1DBD780E371F48A8D941D27906A9CFF5FD3F",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.580.3/copilot-language-server-win32-x64-1.580.3.zip",
+      "checksum": "BEB803A170FAC9488D2F4AC7CE7BB5B2F98EAA7AA4E6AFEED71743E7126D02BB",
       "algorithm": "sha256"
     },
     {
@@ -986,18 +986,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.43.7.pkg",
-      "checksum": "1B127928D0AB5383FBEBA6AF3CE03ADB67B43D8A8D068C4873EFBE9C627A8958",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.0.pkg",
+      "checksum": "5044A0BAA0A079B12519E75E5C3D52FDB90CA259A1C4D33777AE7889180C941C",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.7.zip",
-      "checksum": "823285D1DFB9ED0F1DF8A5AC28591A58D574FBF4680DF53D74452E9A44937557",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.0.zip",
+      "checksum": "2FBFC895601EF6C136A4D21E36E866334103377251F773A3D3303B64E7024450",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.7.zip",
-      "checksum": "392C068DBE744158B8D78B799D45CE2CAB314718A59C52CA87F1A023351260C7",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.0.zip",
+      "checksum": "69A1B056E16E7900DF1995097187C658E3ECC4230F69592933537E4E027BAADE",
       "algorithm": "sha256"
     },
     {
