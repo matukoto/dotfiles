@@ -126,28 +126,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.16/uv-aarch64-apple-darwin.tar.gz",
-      "checksum": "6705A3FDF9D789910AEB02BCD0B5AA865C62E7A524C5EF997599F263D98EC94C",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-aarch64-apple-darwin.tar.gz",
+      "checksum": "12D7E5283A4107716389940D8B7B9EFF3E5E8152EDF3CF51B26D3A7B6736B4AB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.16/uv-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "C77507DC9736990C165D85D770DD71429145ADBCA18E26E08A0576D095521511",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "3DBBF7B37A9D0AF4522AC710A56B76217EE99679F4ADED4B1CEB6F72EE37D825",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.16/uv-x86_64-apple-darwin.tar.gz",
-      "checksum": "E76E05D64074F93886EA529D35CBADEA6E416761C901912CCF2E921529B51EF2",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-apple-darwin.tar.gz",
+      "checksum": "EB37547E938896BCAA35FB0D7E52B41CB5F62CF4E41F5EA5CC676216E8EF25FF",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.16/uv-x86_64-pc-windows-msvc.zip",
-      "checksum": "340717C4FB84FE07E4FFE8FA44C2108626992F7A0C8607DFE780FF7CB915C351",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-pc-windows-msvc.zip",
+      "checksum": "36F0B1614657755DB8782842A627BC56F293A6275CFC5D14FA2D62B215646A55",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/astral-sh/uv/0.13.16/uv-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "C8FEA3319E17287DB480499FC84D24047001F5D556415E119101EFEFA16B1121",
+      "id": "github_release/github.com/astral-sh/uv/0.13.17/uv-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "FC144C577172CBFA374CBA6D7C5495007E9D176CC8EEA57B028797E8CCE817D5",
       "algorithm": "sha256"
     },
     {
@@ -226,23 +226,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-aarch64-apple-darwin.tar.gz",
-      "checksum": "59D7C09BF77D0E7C16DE6A763401192A0FB21D72F76D037CAA75493FBBFA751E",
+      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "C4AC5063C095BCD7981A217464DB6A4204EBBF64A3363FB8F2D7B295E4E659AD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-aarch64-unknown-linux-gnu.tar.gz",
-      "checksum": "372F3247B8A53201F254A914AFEBF168E56428D2BB4A2066C6CDF917C6A2BA21",
+      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz",
+      "checksum": "99EE3D12DC6FB5D3C13B6FFBEF4F7F877DC98D3479E702AFB82C5BF75C9FF736",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-x86_64-pc-windows-msvc.zip",
-      "checksum": "8DAFC839DEC532F0C6AAB7CBBDB346D61F86774F27A910E0D3ECC1E36A5C2423",
+      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip",
+      "checksum": "D3EABED6232111769FC1FBE344FF09FD676B350D7CA93EBE876123590DC83B73",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.23.0/delta-0.23.0-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "1472CAD04C27EF25E986A04BDEC77F8EB0C2BA3B1A8C9C0A5AC5440E2A10C17A",
+      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "8F5AD5ABDB78A5989EC57C3BFE242DF13215815944CCDC43E71A0BE3655A5B58",
       "algorithm": "sha256"
     },
     {
@@ -376,28 +376,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.4/copilot-language-server-darwin-arm64-1.580.4.zip",
-      "checksum": "FCF410DBFCA7E0D9371790B48566000409A1D8D6886F4EC84F38B4309A0FE956",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.581.0/copilot-language-server-darwin-arm64-1.581.0.zip",
+      "checksum": "6DC479F9BB2CCB4CA03601053AA80157E976B3C4F85F7D85F21B81B39E014876",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.4/copilot-language-server-darwin-x64-1.580.4.zip",
-      "checksum": "06E857F1E7377EFDBC7D1E0FC3E52682B277C1AD70D6511B87E60046162EA0AA",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.581.0/copilot-language-server-darwin-x64-1.581.0.zip",
+      "checksum": "58CBA9BCEDF717A3CFC145AE7ACBC54127AFD08B9EF7B39F543C171A822C5E11",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.4/copilot-language-server-linux-arm64-1.580.4.zip",
-      "checksum": "51846D2B6C553B1967E351E4ADBC25CE17863F09CF76773FADEF8D86FD96527C",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.581.0/copilot-language-server-linux-arm64-1.581.0.zip",
+      "checksum": "37DAE7FDEA1232DB2AA325AAA4F6C693E926A95BEDD26C5C3CD03D82E7C31268",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.4/copilot-language-server-linux-x64-1.580.4.zip",
-      "checksum": "308245707E4062C11D45A5B3B7523A73BD1ECA2B884D30555A91979205FC922E",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.581.0/copilot-language-server-linux-x64-1.581.0.zip",
+      "checksum": "0CC9041006319716AE1DC7D3F0E9831565120A0026FD8B6F8E6A6086E05F1158",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-language-server-release/1.580.4/copilot-language-server-win32-x64-1.580.4.zip",
-      "checksum": "890805EB5A5F8A92F16FF3C43CA8BDEB6DF6E9DF77B5681946723E6F37587E4D",
+      "id": "github_release/github.com/github/copilot-language-server-release/1.581.0/copilot-language-server-win32-x64-1.581.0.zip",
+      "checksum": "F2089BBB05AE9FA45699252C41E2B13DD2A5CDE5176F11FBBDFAC6A6BD6F70F6",
       "algorithm": "sha256"
     },
     {
