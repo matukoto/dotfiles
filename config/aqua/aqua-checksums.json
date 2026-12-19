@@ -226,23 +226,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-aarch64-apple-darwin.tar.gz",
-      "checksum": "C4AC5063C095BCD7981A217464DB6A4204EBBF64A3363FB8F2D7B295E4E659AD",
+      "id": "github_release/github.com/dandavison/delta/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "A18A04A2F09B20851E56B51C7EF85AAFE47A241FDD223B9E1936F3BA3F17D35D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz",
-      "checksum": "99EE3D12DC6FB5D3C13B6FFBEF4F7F877DC98D3479E702AFB82C5BF75C9FF736",
+      "id": "github_release/github.com/dandavison/delta/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz",
+      "checksum": "116F1FC17F8EB68A41C2FB80222B6A5FF6C864403B224B7DA71EB98264DF6DB8",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip",
-      "checksum": "D3EABED6232111769FC1FBE344FF09FD676B350D7CA93EBE876123590DC83B73",
+      "id": "github_release/github.com/dandavison/delta/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip",
+      "checksum": "5F5A533507D1E201EFF1653A08201A7ABD2B04D7467CBF28531BCA7520457DAC",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/dandavison/delta/0.24.0/delta-0.24.0-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "8F5AD5ABDB78A5989EC57C3BFE242DF13215815944CCDC43E71A0BE3655A5B58",
+      "id": "github_release/github.com/dandavison/delta/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "40A419159A6EDCC8F8E23CDB68C7CBC6BB3648410E3D0261F680894CE57E9960",
       "algorithm": "sha256"
     },
     {
@@ -346,33 +346,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-darwin-arm64.tar.gz",
-      "checksum": "0F3B25A8BB122D748A3ED09338BE6AAC849530AB58484966E80C72E33C7504E6",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-darwin-arm64.tar.gz",
+      "checksum": "27BFE735803D9B3AABFE1D56A56467E25B651314219C57F7C4657742D6CF1397",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-darwin-x64.tar.gz",
-      "checksum": "C22316EC422FB52788F48F85816225F265CDE20CC89D8F6101CDC6855591D466",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-darwin-x64.tar.gz",
+      "checksum": "43244295147A8CD36826374D5869D2B81BBF54FEAB27632FC54AC0DC0C6DC4DB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-linux-arm64.tar.gz",
-      "checksum": "0577F2192CD971085C6DBEDD503C8B31430168C939BAAF55437489DCF3680789",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-linux-arm64.tar.gz",
+      "checksum": "CF54443FC1A324FA72EB1A5A94F22F622252B54BF43AF7C9D8E892F155EA6701",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-linux-x64.tar.gz",
-      "checksum": "9447E637F62009E9147DE6708F147A90104D61BBC1FC8A1ACE9DE5BEA32922DB",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-linux-x64.tar.gz",
+      "checksum": "B505A3226876543E5F24A20FE00916B80ECE8D349A78E7AB6D37DCB368BDDF87",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-win32-arm64.zip",
-      "checksum": "0190E44C74FA3DB35F86763F9436124322E224D2326E00B07FECE6B0B43FB579",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-win32-arm64.zip",
+      "checksum": "38EAFA7874DAB54BB5558056CCE5FB1C1247F7197F7AEEF54D9F633CE874C8A0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/github/copilot-cli/v1.0.128/copilot-win32-x64.zip",
-      "checksum": "1AE82EB2DF4861F198B94FAB2C4293FFF50EA54A2C212D11698019CE3B32C034",
+      "id": "github_release/github.com/github/copilot-cli/v1.0.129/copilot-win32-x64.zip",
+      "checksum": "28EFE3638A107A8046AC2CA6EE93D05F1E9FA65051748D2FC0B2D62DF94B3EAE",
       "algorithm": "sha256"
     },
     {
@@ -986,18 +986,18 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.3.pkg",
-      "checksum": "C7CA3948C42874F2E9B53C5169B9762A2D1015E438FC1E70FF84756FDA604512",
+      "id": "http/awscli.amazonaws.com/AWSCLIV2-2.44.4.pkg",
+      "checksum": "CA77A9815988BE0B0C2803726EA1E01A039D03DBFE1C22ED7AE42EBD7A1948B2",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.3.zip",
-      "checksum": "A29A0FFB6E22CA5CC9C9E7CDD8AE101FB8414F1AD616FD14EA9F5C9DFE02443C",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.4.zip",
+      "checksum": "718655C687F8D8D68C441592D27244862E0D1B459E2FB627C44F6DBAA444C0C9",
       "algorithm": "sha256"
     },
     {
-      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.3.zip",
-      "checksum": "E01CAA764C28810D6384793E39C25A93FA98A6BB7C4ACDE01D835776B297AA55",
+      "id": "http/awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.4.zip",
+      "checksum": "B4203A96DCA8E9D1E6D0115DDA981062C4BD5FDF251AC4909777714EE70ECA2A",
       "algorithm": "sha256"
     },
     {
