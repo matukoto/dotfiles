@@ -51,8 +51,9 @@ LSP / formatter / CLI バイナリ本体は
   SKK ベースの日本語入力を担当。
   `markdown` のときだけ `keepState` を有効にする挙動もここ。
 - **Git / レビュー**:
-  `gitsigns.lua`, `diffview.lua`, `gitgraph.lua`, `octo.lua` が
-  差分表示、履歴確認、GitHub 上のレビュー補助を担当。
+  `gitsigns.lua` は行単位の変更を表示し、`octo.lua` は GitHub 上のレビューを補助する。
+  `gin.lua` のキー操作と変更ファイルの自動プレビューは
+  [Gin の設定と操作](../../docs/gin.md) を参照。
 - **ファイラ / ターミナル / セッション**:
   `fern.lua`, `fyler.lua`, `yazi.lua`, `bufterm.lua`,
   `termite.lua`, `auto-session.lua`, `project.lua` が

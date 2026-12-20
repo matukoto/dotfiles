@@ -50,6 +50,8 @@ Nix を使わず Neovim・Zsh 等を symlink 配備する場合は、
 
 ## ツール別 README
 
+macOS の Raycast の設定手順は [`docs/raycast.md`](docs/raycast.md) を参照。
+
 Fish から Zsh への移行調査・作業状況は
 [`docs/fish-to-zsh.md`](docs/fish-to-zsh.md) に記録。
 

@@ -32,6 +32,7 @@ return {
         border = 'rounded',
       })
       vim.w[win].gin_origin_win = origin
+      vim.w[win].gin_float = true
       local ok, err = pcall(vim.cmd, command)
       if not ok then
         vim.api.nvim_win_close(win, true)
@@ -69,13 +70,46 @@ return {
   },
   -- config function to define autocmds and custom functions after loading
   config = function()
-    -- Define custom functions globally or within this scope
-    -- Make them global if called directly from autocmds or keymaps outside this config
-    _G.MyGinLogSettings = function()
-      vim.keymap.set('n', 'if', '<Plug>(gin-action-fixup:instant-fixup)', { buffer = true, silent = true })
-      vim.keymap.set('n', 'ir', '<Plug>(gin-action-fixup:instant-reword)', { buffer = true, silent = true })
-      vim.keymap.set('n', '<CR>', '<Plug>(gin-action-show:vsplit)', { buffer = true, silent = true })
-      vim.opt_local.cursorline = true
+    local function show_log_commit(buf)
+      local log_win = vim.api.nvim_get_current_win()
+      local floating = vim.api.nvim_win_get_config(log_win).relative ~= ''
+      local target = require('config.gin_preview').edit_target(log_win)
+      if not target then
+        return
+      end
+
+      vim.fn['denops#request']('gin', 'action:action:show:edit', { buf })
+      if not floating then
+        return
+      end
+
+      local detail = vim.api.nvim_get_current_buf()
+      if detail == buf or vim.bo[detail].filetype ~= 'gin-buffer' then
+        return
+      end
+
+      vim.api.nvim_win_set_buf(target, detail)
+      vim.api.nvim_set_current_win(target)
+      for _, win in ipairs(vim.api.nvim_tabpage_list_wins(0)) do
+        if
+          vim.api.nvim_win_is_valid(win)
+          and (win == log_win or vim.w[win].gin_float)
+          and vim.api.nvim_win_get_config(win).relative ~= ''
+        then
+          vim.api.nvim_win_close(win, false)
+        end
+      end
+    end
+
+    local function setup_log(buf)
+      if not vim.api.nvim_buf_is_valid(buf) then
+        return
+      end
+      vim.keymap.set('n', 'if', '<Plug>(gin-action-fixup:instant-fixup)', { buffer = buf, silent = true })
+      vim.keymap.set('n', 'ir', '<Plug>(gin-action-fixup:instant-reword)', { buffer = buf, silent = true })
+      vim.keymap.set('n', '<CR>', function()
+        show_log_commit(buf)
+      end, { buffer = buf, silent = true, desc = 'Show Gin log commit' })
     end
 
     _G.GinCheckoutCurrentFile = function()
@@ -107,9 +141,11 @@ return {
     vim.api.nvim_create_autocmd('FileType', {
       pattern = 'gin-log',
       group = gin_augroup,
-      callback = function()
-        vim.schedule(_G.MyGinLogSettings)
-      end, -- Schedule to ensure buffer is ready
+      callback = function(event)
+        vim.schedule(function()
+          setup_log(event.buf)
+        end)
+      end,
     })
     vim.api.nvim_create_autocmd('FileType', {
       pattern = 'gin-status',

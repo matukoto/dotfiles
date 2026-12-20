@@ -35,8 +35,8 @@ Vim 本体の設定は `vimrc` に集約。
   `skkeleton-state-popup` が日本語検索と SKK 入力を担当。
   辞書・候補表示・Deno ベースの補助設定も `vimrc` 側で実施。
 - **Git / 差分**:
-  `vim-gin`, `nvim-gin-preview` が `GinStatus`, `GinLog`,
-  patch preview などの Git 操作を Vim から扱う構成。
+  `vim-gin` で `GinStatus`、`GinLog`、`GinPatch` などを使う。
+  キー操作と表示先は [Gin の設定と操作](../../docs/gin.md#vim-の設定) を参照。
 - **ファイラ**:
   `vim-fern`, `fern-preview.vim`, `vim-fern-git-status`,
   `vim-fern-hijack` がファイルツリー、Git 状態表示、
