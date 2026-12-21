@@ -606,28 +606,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/nushell/nushell/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz",
-      "checksum": "1D0E642EF3BFF22113A82749A0FA24A0126F4FEA0DB46A5909E56E94A4B57527",
+      "id": "github_release/github.com/nushell/nushell/0.118.0/nu-0.118.0-aarch64-apple-darwin.tar.gz",
+      "checksum": "C5068C9EB4F4D78504AC8ACF5899655964DB42EE6AA443256970BF02E89A046C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/nushell/nushell/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz",
-      "checksum": "E1A4FF6BAA2D7976BB51ECCFD44295A871CDD0BC69890A5E9B3B83A0ABD9ACB1",
+      "id": "github_release/github.com/nushell/nushell/0.118.0/nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz",
+      "checksum": "0E79AF5DD5D67B76015E6F28E87D2E7AE214ECFE084FDAE77CF63352945D4956",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/nushell/nushell/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz",
-      "checksum": "F44A99227D1FD19D7DA9B4A60ADBE32BF45700DC25F1A3CB08E4979DEE0C1B2F",
+      "id": "github_release/github.com/nushell/nushell/0.118.0/nu-0.118.0-x86_64-apple-darwin.tar.gz",
+      "checksum": "452089261DAF2F75BDBA437C99C90D335EF93030BA3805DECC0EBF7109964A05",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/nushell/nushell/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip",
-      "checksum": "8A135F25D3F22F1542107EB117E94628AF35CE65402CBC098BFB26914227D3B2",
+      "id": "github_release/github.com/nushell/nushell/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.zip",
+      "checksum": "6BA22579B3C2C9A4A7754B195F83469B2DC2106642F5CC9D880D26300A8978B0",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/nushell/nushell/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "2B808786D44AF41170A29F8B9A15B5113BB6EA5DDA9221098ECA932F8A149924",
+      "id": "github_release/github.com/nushell/nushell/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "E092C5E6CE99401850B12CC7E8E7FF642C5F976DB13130E2A2ADD7E4F2B87B56",
       "algorithm": "sha256"
     },
     {
@@ -796,33 +796,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-apple-darwin.tar.gz",
-      "checksum": "216B41285A4E07BA8029ECC3E084F7C695186C274F4AE157D8787DE25D93498E",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-apple-darwin.tar.gz",
+      "checksum": "96FA6D873E164A4A426BDF4189858C6B8CCF7D29375CA2F5B2E6F8082509C8E5",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-pc-windows-msvc.zip",
-      "checksum": "79D95A4BC7158974E014000C5EAF9E8EC8B0D8747F412E75490C563D8BC5EB27",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-pc-windows-msvc.zip",
+      "checksum": "8036AA2D863278520252406757E55966E870B3EE5DAF5BFD4B521C78B7D280D1",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "D29296FAADD11DB877086492DCA0A3E8BB042DDAF9C3501323102A35EA20A499",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "D75976C3C9DC52DA148657E7615AC04F7AA93AE0C87E5C67CD938E252812BDB4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-apple-darwin.tar.gz",
-      "checksum": "BD4ECA9C15938F848002E8C87B33D5A6EB15D4126E20049482BBD1186623A55C",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-apple-darwin.tar.gz",
+      "checksum": "D889EDE64E6ADFC030C3C096BA876F36AC2F9CCBF65E77A97541720EBB300F7E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
-      "checksum": "072C2829E53D009B32BFA11A176900C2E7EE8348245BCC5B48E4F283519BE227",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-pc-windows-msvc.zip",
+      "checksum": "902E7E321B0021E88A27D4FAABD0D04798346A18721B857F139EF62E2D532601",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/starship/starship/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "FBB1A6B10F148B0CC7A174601430D0F29B80DF2A115F2AB2CFC3B1C744DF0E04",
+      "id": "github_release/github.com/starship/starship/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "E37C84A07C3ED34DA273934C2474380DDAC1F1C67A6593051E8A938B04E3E168",
       "algorithm": "sha256"
     },
     {
@@ -1056,33 +1056,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-darwin-arm64.zip",
-      "checksum": "48CF893A28A3DF18C03A541A2174DFE35FD0CDB316CEB841544500BCFAAFC197",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-darwin-arm64.zip",
+      "checksum": "A382E36FB99B01EF514C3320F570344C0AB40AFBEA54489EEE70B8387E485081",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-darwin-x64.zip",
-      "checksum": "F96D1A9C8DB1C083EDCFF77414A8FF401449D66F388A817D3492ECA99DA63A18",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-darwin-x64.zip",
+      "checksum": "3F519C538615D02F78118A869D4AB048713056C8F2DA3A551AD7073386EABF14",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-linux-arm64.tar.gz",
-      "checksum": "14416C34A8B777A9F4F1631EB17B6C4D075C0C7B9A715D45EB7782217437AF19",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-linux-arm64.tar.gz",
+      "checksum": "4E0EFF937A94EA45A354AD91B8DE361893E339B6DD8EE75551F2F4CED71BCB00",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-linux-x64.tar.gz",
-      "checksum": "DF2551F1E95CB7F2A2582643303693FAF09D0CDA16689D5F9F7B1FF380BDD170",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-linux-x64.tar.gz",
+      "checksum": "CF5C94301005EB2691AA526A1FB5F2295AD87CEA960B8C10AF1EFA3E0857C668",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-windows-arm64.zip",
-      "checksum": "573F4637EA57A3B8032070E3E0FFCC5AC928CBC1E3D0E24684B57635F5A45663",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-windows-arm64.zip",
+      "checksum": "F72AF2930294641CCF542C5A27A12EF11FBE71A53E328D9BA4AAF9670FB67630",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.4/opencode-windows-x64.zip",
-      "checksum": "7C4144022253C815081F220C9A41EC1DD0177F731B3C82A433D581AEA9D7B760",
+      "id": "http/opencode.ai/files/bin/2.6.5/opencode-windows-x64.zip",
+      "checksum": "46482C73AD38C40263A14532EDE8E0C79D9B34015DB9B4C9D80A10D5577E030A",
       "algorithm": "sha256"
     },
     {
