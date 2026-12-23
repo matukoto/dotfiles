@@ -246,28 +246,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-aarch64-apple-darwin.zip",
-      "checksum": "09A92F9C78AE8F6215631156DD5585F038AA81F9E20D185D6F8A7DCFE925E17F",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-apple-darwin.zip",
+      "checksum": "CA251CC3A3E5372D6E3E45FE897F618B85B810996D23397D5C07C2581E7D0B85",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-aarch64-unknown-linux-gnu.zip",
-      "checksum": "038787CEF2029B4C8260ABFEA17BBFD7B7AF2D62E023D4D629D0006848C36DF1",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "1BD35139F9C0834E9B79D251584109CBE645954262F6378DE313DAE527D98E2C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-apple-darwin.zip",
-      "checksum": "A9B39EF1FB1839EB3A5C37573F3967CE43BE4EA0CC0592CACEC7A924B2F9E6CB",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-apple-darwin.zip",
+      "checksum": "23CF3F22B41BED39EB3B417F75420125241A6813F82D2E13C582B3D7DA54F26C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
-      "checksum": "EFDEB5D780FABA02B4AF2DDDAAAE6B360C188F97F0E43774DF56E0240B7AEADE",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "A450F28DE01BCAD49005EB4A1963883E871C19A0A1F642292882E5D079F3482D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.9/deno-x86_64-unknown-linux-gnu.zip",
-      "checksum": "96D071A7EFE3104F3AAB665EA4CFD7BE8268A9B0E1ECDB4648B0108DA91DD909",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "8CE63C0F2940D01C56D01C24669876398F2308ACE98791F0648E882E09CB2B63",
       "algorithm": "sha256"
     },
     {
@@ -1056,33 +1056,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-darwin-arm64.zip",
-      "checksum": "BB743972E90A818371C432E7076646B7FB2872B94C8B3EBD31717DE4C636253D",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-darwin-arm64.zip",
+      "checksum": "D9E33DC8611784F98BFDF290A43FA3CD08C6C3DA81E241BEA583FE09C728CE51",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-darwin-x64.zip",
-      "checksum": "2A428599E550CFD22B70A761C16D06B83F3E77F60FF6E136457E9BFF33131CAA",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-darwin-x64.zip",
+      "checksum": "B13E35A091AA5660A878EC47F572665C954259DE610BDCBBE8377F2A6EE9350C",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-linux-arm64.tar.gz",
-      "checksum": "503B9673EF2D38FF0AC9253388B9EB51A239D7D11AF2FC8388D9872E0A67BBA2",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-linux-arm64.tar.gz",
+      "checksum": "0DFA90D9C80B232D017B6D14432306E47ED491EB9E99EFDF2A8C2B4E261EE184",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-linux-x64.tar.gz",
-      "checksum": "66C939505A2F03124AFBE472501BE419AB12C41458563AE09932C8BC6AA5072E",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-linux-x64.tar.gz",
+      "checksum": "528CA8F31E1260AC12E3A1898227637FEC5254FD0286F0B56DBE740B8BA87217",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-windows-arm64.zip",
-      "checksum": "E8BAB42CBBB97230F08EB6CB62929037C15D41286F12B82A0B2EFAE314F61BBF",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-windows-arm64.zip",
+      "checksum": "BEF0125416678332C391F9EF3F806B4B83961350572017F8639C6DED2660C385",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.6/opencode-windows-x64.zip",
-      "checksum": "27C459B7507A9D1C9177130113DDFC030DD2002A6377492A619EB0D8719BED02",
+      "id": "http/opencode.ai/files/bin/2.6.7/opencode-windows-x64.zip",
+      "checksum": "F0714EB89B2DC8390B75F1A739F7AC6BD1A873B046DB6673672DD9D8D939F1C2",
       "algorithm": "sha256"
     },
     {
