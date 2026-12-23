@@ -24,7 +24,7 @@ packages:
   - name: jqlang/jq@jq-1.8.2
   - name: atuinsh/atuin@v18.29.0
   - name: sxyazi/yazi@v26.9.1
-  - name: denoland/deno@v2.9.9
+  - name: denoland/deno@v2.9.10
   - name: kubernetes/kubectl@v1.38.0
   - name: kubernetes-sigs/kind@v0.33.0
   - name: docker/cli@v27.4.1
@@ -41,7 +41,7 @@ packages:
   - name: astral-sh/uv@0.14.0
   - name: oven-sh/bun@bun-v1.5.0
   - name: tree-sitter/tree-sitter@v0.27.3
-  - name: anomalyco/opencode@v2.6.6
+  - name: anomalyco/opencode@v2.6.7
   - name: github/copilot-cli@v1.0.129
   - name: sharkdp/hyperfine@v2.0.0
   - name: openai/codex@rust-v0.179.0
