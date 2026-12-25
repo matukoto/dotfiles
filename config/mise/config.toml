@@ -1,7 +1,7 @@
 [tools]
     # language runtime
     "java" = { version = "temurin-25.0.5+8.0.LTS", release_type = "ga" }
-    "rust" = "1.100.1"
+    "rust" = "1.101.0"
     "go" = "1.27.5"
     "node" = "26.15.1"
     "npm" = "12.2.3"
