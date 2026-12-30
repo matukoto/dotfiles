@@ -1056,33 +1056,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-darwin-arm64.zip",
-      "checksum": "D9E33DC8611784F98BFDF290A43FA3CD08C6C3DA81E241BEA583FE09C728CE51",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-darwin-arm64.zip",
+      "checksum": "241B846A3008C6B5CA091F50D9CEDCFCEBD21B298D51E9B83C451BB2821A055C",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-darwin-x64.zip",
-      "checksum": "B13E35A091AA5660A878EC47F572665C954259DE610BDCBBE8377F2A6EE9350C",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-darwin-x64.zip",
+      "checksum": "D6DE7FF9C2D230D1DB7B0EF7BE6B94C586C6BF88C719B9B2C35BE849B8781061",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-linux-arm64.tar.gz",
-      "checksum": "0DFA90D9C80B232D017B6D14432306E47ED491EB9E99EFDF2A8C2B4E261EE184",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-linux-arm64.tar.gz",
+      "checksum": "15ED34EBF68256A86B808CCBD99D32E9AB654186487C06D8199ACB662EDB498A",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-linux-x64.tar.gz",
-      "checksum": "528CA8F31E1260AC12E3A1898227637FEC5254FD0286F0B56DBE740B8BA87217",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-linux-x64.tar.gz",
+      "checksum": "DA3079AD0A80FA2C4C751AC5A14E1D6F7877F2529CBC417A039FE563E7171C60",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-windows-arm64.zip",
-      "checksum": "BEF0125416678332C391F9EF3F806B4B83961350572017F8639C6DED2660C385",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-windows-arm64.zip",
+      "checksum": "72C504B5B96A5BB300C0603DD97D223EBD289A9F48E38C0CD08755ECA74B1B71",
       "algorithm": "sha256"
     },
     {
-      "id": "http/opencode.ai/files/bin/2.6.7/opencode-windows-x64.zip",
-      "checksum": "F0714EB89B2DC8390B75F1A739F7AC6BD1A873B046DB6673672DD9D8D939F1C2",
+      "id": "http/opencode.ai/files/bin/2.7.0/opencode-windows-x64.zip",
+      "checksum": "F4C6984BF4C2A1992DDABA521FFB6D2010928257B625A73C503F7F793C0DD7FA",
       "algorithm": "sha256"
     },
     {
