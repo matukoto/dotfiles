@@ -22,7 +22,7 @@ packages:
   - name: junegunn/fzf@v0.77.0
   - name: sharkdp/fd@v10.5.2
   - name: jqlang/jq@jq-1.8.2
-  - name: atuinsh/atuin@v18.29.0
+  - name: atuinsh/atuin@v18.30.0
   - name: sxyazi/yazi@v26.9.1
   - name: denoland/deno@v2.9.10
   - name: kubernetes/kubectl@v1.38.0
