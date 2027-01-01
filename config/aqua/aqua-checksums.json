@@ -151,23 +151,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.30.0/atuin-aarch64-apple-darwin.tar.gz",
-      "checksum": "85D0A9C0466FC7C143E9614BD01648791489C35CAFF23B7528474369805E4480",
+      "id": "github_release/github.com/atuinsh/atuin/v18.30.1/atuin-aarch64-apple-darwin.tar.gz",
+      "checksum": "B551AA79827CDE6935FEEBC3B55D57A9B71DABD472F128685D8065899F7A5088",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.30.0/atuin-aarch64-unknown-linux-musl.tar.gz",
-      "checksum": "F59494B03D7ED23D36C2000CD8CBB827707F471737C52B7289C4A0E4AC257457",
+      "id": "github_release/github.com/atuinsh/atuin/v18.30.1/atuin-aarch64-unknown-linux-musl.tar.gz",
+      "checksum": "B209C8802E187537C062417B4C6C6B7DD7A58B9542E605835379DF687B4C4600",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.30.0/atuin-x86_64-pc-windows-msvc.zip",
-      "checksum": "8B16ACF8C00B43761F73887682E03FC505AD0F91763886552361A6123DA9CC9C",
+      "id": "github_release/github.com/atuinsh/atuin/v18.30.1/atuin-x86_64-pc-windows-msvc.zip",
+      "checksum": "A6726EF0737D9275F02FF1F210F0F0A8A95D2A9609E16AAF98A47BC899A1783E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/atuinsh/atuin/v18.30.0/atuin-x86_64-unknown-linux-musl.tar.gz",
-      "checksum": "7A04F742C06FF79AAD469D03F2C7D19D02CE5B5952CC98CF28AED0633F9CD56B",
+      "id": "github_release/github.com/atuinsh/atuin/v18.30.1/atuin-x86_64-unknown-linux-musl.tar.gz",
+      "checksum": "1862036655B3AA6D36089A007972654A07033546036A7E9A3F8F2EABF9B6FCE8",
       "algorithm": "sha256"
     },
     {
